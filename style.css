@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #344955;
+  padding: 40px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Kart Tasarımı */
+.card {
+  background: rgb(130, 166, 185);
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(12, 12, 12, 0.1);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card h2 {
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.card ul {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.card ul li {
+  margin: 10px 0;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #545454;
+  color: rgb(252, 252, 252);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #545454;
+}
+
+/* Öne çıkan paket */
+.featured {
+  background-color: #545454;
+  color: rgb(213, 213, 213);
+  transform: scale(1.05);
+}
+
+.featured button {
+  background-color:rgb(130, 166, 185);
+  color: #ffffff;
+}
+
+/* Responsive - Mobil */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
